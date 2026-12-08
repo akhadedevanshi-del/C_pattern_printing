@@ -19,21 +19,13 @@ The program uses two loops to control the number of rows and stars printed in ea
 - printf() Function
 - Loop Control
 
-## 💻 How to Run
-1. Clone or download this repository.
-2. Open the `.c` file in a C compiler or IDE.
-3. Compile and run the program.
-4. View the printed star pattern.
-
 ## 📷 Sample Output
-
-```text
 *
 * *
 * * *
 * * * *
 * * * * *
-```
+
 
 ## 🎯 Learning Outcome
 This project helped me understand nested loops and how they can be used to create patterns using C programming.
